@@ -1,0 +1,8 @@
+{
+  "label": "Mi gran categoría",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Esta es la categoría principal"
+  }
+}
